@@ -1,11 +1,11 @@
 {
-  "name": "mcp-ssh-server",
+  "name": "@iflow-mcp/mixelpixx-ssh-server",
   "version": "1.0.0",
   "description": "An MCP server that provides SSH and serial console access to remote servers and network devices",
   "main": "build/index.js",
   "type": "module",
   "bin": {
-    "mcp-ssh-server": "./build/index.js"
+    "iflow-mcp-mixelpixx-ssh-server": "./build/index.js"
   },
   "scripts": {
     "build": "tsc",
@@ -13,19 +13,27 @@
     "start": "node build/index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": ["mcp", "ssh", "serial", "console", "network", "switch"],
+  "keywords": [
+    "mcp",
+    "ssh",
+    "serial",
+    "console",
+    "network",
+    "switch"
+  ],
   "author": "",
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^0.6.0",
-    "ssh2": "^1.11.0",
+    "@serialport/parser-readline": "^12.0.0",
+    "dotenv": "^17.2.4",
     "serialport": "^12.0.0",
-    "@serialport/parser-readline": "^12.0.0"
+    "ssh2": "^1.11.0"
   },
   "devDependencies": {
     "@types/node": "^18.0.0",
     "@types/ssh2": "^1.11.0",
-    "typescript": "^5.0.0",
-    "ts-node": "^10.9.1"
+    "ts-node": "^10.9.1",
+    "typescript": "^5.0.0"
   }
 }
